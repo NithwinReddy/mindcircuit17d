@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>DevOps C6</h1>
+<h1>RATION BIYYAM</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
